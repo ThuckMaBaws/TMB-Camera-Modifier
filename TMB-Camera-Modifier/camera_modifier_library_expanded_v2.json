@@ -1,0 +1,3182 @@
+{
+  "cameras_and_lenses": [
+    {
+      "name": "Polaroid SX-70 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Polaroid SX-70 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid SX-70 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Polaroid SX-70 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid SX-70 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Polaroid SX-70 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid SX-70 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Polaroid SX-70 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid SX-70 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Polaroid SX-70 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid SX-70 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Polaroid SX-70 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid 600 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Polaroid 600 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid 600 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Polaroid 600 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid 600 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Polaroid 600 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid 600 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Polaroid 600 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid 600 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Polaroid 600 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Polaroid 600 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Polaroid 600 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm Instax Mini + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Fujifilm Instax Mini using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm Instax Mini + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Fujifilm Instax Mini using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm Instax Mini + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Fujifilm Instax Mini using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm Instax Mini + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Fujifilm Instax Mini using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm Instax Mini + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Fujifilm Instax Mini using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm Instax Mini + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Fujifilm Instax Mini using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon AE-1 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Canon AE-1 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon AE-1 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Canon AE-1 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon AE-1 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Canon AE-1 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon AE-1 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Canon AE-1 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon AE-1 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Canon AE-1 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon AE-1 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Canon AE-1 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon F3 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Nikon F3 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon F3 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Nikon F3 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon F3 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Nikon F3 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon F3 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Nikon F3 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon F3 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Nikon F3 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon F3 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Nikon F3 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus OM-1 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Olympus OM-1 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus OM-1 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Olympus OM-1 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus OM-1 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Olympus OM-1 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus OM-1 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Olympus OM-1 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus OM-1 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Olympus OM-1 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus OM-1 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Olympus OM-1 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Pentax K1000 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Pentax K1000 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Pentax K1000 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Pentax K1000 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Pentax K1000 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Pentax K1000 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Pentax K1000 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Pentax K1000 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Pentax K1000 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Pentax K1000 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Pentax K1000 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Pentax K1000 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Minolta X-700 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Minolta X-700 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Minolta X-700 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Minolta X-700 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Minolta X-700 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Minolta X-700 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Minolta X-700 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Minolta X-700 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Minolta X-700 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Minolta X-700 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Minolta X-700 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Minolta X-700 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M3 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Leica M3 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M3 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Leica M3 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M3 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Leica M3 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M3 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Leica M3 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M3 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Leica M3 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M3 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Leica M3 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica Q2 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Leica Q2 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica Q2 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Leica Q2 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica Q2 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Leica Q2 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica Q2 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Leica Q2 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica Q2 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Leica Q2 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica Q2 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Leica Q2 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M10 Monochrom + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Leica M10 Monochrom using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M10 Monochrom + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Leica M10 Monochrom using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M10 Monochrom + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Leica M10 Monochrom using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M10 Monochrom + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Leica M10 Monochrom using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M10 Monochrom + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Leica M10 Monochrom using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Leica M10 Monochrom + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Leica M10 Monochrom using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad 500C/M + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Hasselblad 500C/M using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad 500C/M + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Hasselblad 500C/M using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad 500C/M + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Hasselblad 500C/M using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad 500C/M + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Hasselblad 500C/M using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad 500C/M + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Hasselblad 500C/M using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad 500C/M + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Hasselblad 500C/M using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad H6D + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Hasselblad H6D using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad H6D + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Hasselblad H6D using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad H6D + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Hasselblad H6D using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad H6D + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Hasselblad H6D using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad H6D + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Hasselblad H6D using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Hasselblad H6D + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Hasselblad H6D using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Rolleiflex TLR + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Rolleiflex TLR using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Rolleiflex TLR + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Rolleiflex TLR using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Rolleiflex TLR + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Rolleiflex TLR using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Rolleiflex TLR + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Rolleiflex TLR using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Rolleiflex TLR + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Rolleiflex TLR using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Rolleiflex TLR + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Rolleiflex TLR using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya RB67 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Mamiya RB67 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya RB67 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Mamiya RB67 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya RB67 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Mamiya RB67 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya RB67 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Mamiya RB67 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya RB67 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Mamiya RB67 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya RB67 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Mamiya RB67 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya 7II + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Mamiya 7II using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya 7II + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Mamiya 7II using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya 7II + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Mamiya 7II using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya 7II + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Mamiya 7II using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya 7II + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Mamiya 7II using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Mamiya 7II + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Mamiya 7II using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A7R IV + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Sony A7R IV using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A7R IV + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Sony A7R IV using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A7R IV + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Sony A7R IV using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A7R IV + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Sony A7R IV using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A7R IV + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Sony A7R IV using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A7R IV + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Sony A7R IV using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A1 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Sony A1 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A1 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Sony A1 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A1 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Sony A1 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A1 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Sony A1 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A1 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Sony A1 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sony A1 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Sony A1 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon EOS 5D Mark IV + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Canon EOS 5D Mark IV using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon EOS 5D Mark IV + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Canon EOS 5D Mark IV using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon EOS 5D Mark IV + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Canon EOS 5D Mark IV using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon EOS 5D Mark IV + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Canon EOS 5D Mark IV using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon EOS 5D Mark IV + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Canon EOS 5D Mark IV using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon EOS 5D Mark IV + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Canon EOS 5D Mark IV using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon R5 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Canon R5 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon R5 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Canon R5 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon R5 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Canon R5 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon R5 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Canon R5 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon R5 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Canon R5 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Canon R5 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Canon R5 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon Z8 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Nikon Z8 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon Z8 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Nikon Z8 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon Z8 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Nikon Z8 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon Z8 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Nikon Z8 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon Z8 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Nikon Z8 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Nikon Z8 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Nikon Z8 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X-T5 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Fujifilm X-T5 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X-T5 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Fujifilm X-T5 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X-T5 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Fujifilm X-T5 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X-T5 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Fujifilm X-T5 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X-T5 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Fujifilm X-T5 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X-T5 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Fujifilm X-T5 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X100VI + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Fujifilm X100VI using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X100VI + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Fujifilm X100VI using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X100VI + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Fujifilm X100VI using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X100VI + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Fujifilm X100VI using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X100VI + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Fujifilm X100VI using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Fujifilm X100VI + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Fujifilm X100VI using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Phase One IQ4 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Phase One IQ4 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Phase One IQ4 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Phase One IQ4 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Phase One IQ4 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Phase One IQ4 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Phase One IQ4 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Phase One IQ4 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Phase One IQ4 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Phase One IQ4 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Phase One IQ4 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Phase One IQ4 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sigma fp L + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Sigma fp L using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sigma fp L + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Sigma fp L using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sigma fp L + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Sigma fp L using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sigma fp L + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Sigma fp L using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sigma fp L + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Sigma fp L using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Sigma fp L + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Sigma fp L using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Panasonic Lumix S5II + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Panasonic Lumix S5II using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Panasonic Lumix S5II + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Panasonic Lumix S5II using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Panasonic Lumix S5II + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Panasonic Lumix S5II using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Panasonic Lumix S5II + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Panasonic Lumix S5II using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Panasonic Lumix S5II + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Panasonic Lumix S5II using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Panasonic Lumix S5II + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Panasonic Lumix S5II using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Lomography LC-A+ + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Lomography LC-A+ using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Lomography LC-A+ + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Lomography LC-A+ using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Lomography LC-A+ + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Lomography LC-A+ using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Lomography LC-A+ + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Lomography LC-A+ using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Lomography LC-A+ + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Lomography LC-A+ using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Lomography LC-A+ + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Lomography LC-A+ using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Holga 120N + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Holga 120N using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Holga 120N + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Holga 120N using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Holga 120N + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Holga 120N using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Holga 120N + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Holga 120N using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Holga 120N + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Holga 120N using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Holga 120N + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Holga 120N using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Diana F+ + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Diana F+ using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Diana F+ + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Diana F+ using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Diana F+ + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Diana F+ using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Diana F+ + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Diana F+ using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Diana F+ + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Diana F+ using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Diana F+ + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Diana F+ using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Contax T2 + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Contax T2 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Contax T2 + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Contax T2 using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Contax T2 + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Contax T2 using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Contax T2 + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Contax T2 using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Contax T2 + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Contax T2 using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Contax T2 + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Contax T2 using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Yashica Mat 124G + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Yashica Mat 124G using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Yashica Mat 124G + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Yashica Mat 124G using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Yashica Mat 124G + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Yashica Mat 124G using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Yashica Mat 124G + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Yashica Mat 124G using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Yashica Mat 124G + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Yashica Mat 124G using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Yashica Mat 124G + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Yashica Mat 124G using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Ricoh GR III + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Ricoh GR III using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Ricoh GR III + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Ricoh GR III using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Ricoh GR III + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Ricoh GR III using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Ricoh GR III + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Ricoh GR III using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Ricoh GR III + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Ricoh GR III using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Ricoh GR III + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Ricoh GR III using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus Pen F + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Olympus Pen F using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus Pen F + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Olympus Pen F using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus Pen F + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Olympus Pen F using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus Pen F + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Olympus Pen F using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus Pen F + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Olympus Pen F using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Olympus Pen F + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Olympus Pen F using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Kodak Retina IIa + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Kodak Retina IIa using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Kodak Retina IIa + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Kodak Retina IIa using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Kodak Retina IIa + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Kodak Retina IIa using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Kodak Retina IIa + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Kodak Retina IIa using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Kodak Retina IIa + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Kodak Retina IIa using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Kodak Retina IIa + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Kodak Retina IIa using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Zeiss Ikon Contaflex + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Zeiss Ikon Contaflex using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Zeiss Ikon Contaflex + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Zeiss Ikon Contaflex using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Zeiss Ikon Contaflex + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Zeiss Ikon Contaflex using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Zeiss Ikon Contaflex + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Zeiss Ikon Contaflex using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Zeiss Ikon Contaflex + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Zeiss Ikon Contaflex using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Zeiss Ikon Contaflex + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Zeiss Ikon Contaflex using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Voigtl\u00e4nder Bessa R3M + Canon EF 50mm f/1.2L + Kodak Portra 400",
+      "modifier": "shot on Voigtl\u00e4nder Bessa R3M using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Voigtl\u00e4nder Bessa R3M + Canon EF 50mm f/1.2L + Kodak Ektachrome 100",
+      "modifier": "shot on Voigtl\u00e4nder Bessa R3M using Canon EF 50mm f/1.2L with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Voigtl\u00e4nder Bessa R3M + Nikon 105mm f/2.5 + Kodak Portra 400",
+      "modifier": "shot on Voigtl\u00e4nder Bessa R3M using Nikon 105mm f/2.5 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Voigtl\u00e4nder Bessa R3M + Nikon 105mm f/2.5 + Kodak Ektachrome 100",
+      "modifier": "shot on Voigtl\u00e4nder Bessa R3M using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Voigtl\u00e4nder Bessa R3M + Leica Summicron-M 35mm f/2 + Kodak Portra 400",
+      "modifier": "shot on Voigtl\u00e4nder Bessa R3M using Leica Summicron-M 35mm f/2 with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "Voigtl\u00e4nder Bessa R3M + Leica Summicron-M 35mm f/2 + Kodak Ektachrome 100",
+      "modifier": "shot on Voigtl\u00e4nder Bessa R3M using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain",
+      "traits": [
+        "cinematic",
+        "authentic",
+        "textured"
+      ],
+      "best_for": [
+        "portraits",
+        "street photography",
+        "editorial work"
+      ]
+    },
+    {
+      "name": "iPhone 13 Pro",
+      "modifier": "shot on iPhone 13 Pro, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "iPhone 15 Pro Max",
+      "modifier": "shot on iPhone 15 Pro Max, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "Google Pixel 8 Pro",
+      "modifier": "shot on Google Pixel 8 Pro, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "Samsung Galaxy S24 Ultra",
+      "modifier": "shot on Samsung Galaxy S24 Ultra, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "Huawei P60 Pro",
+      "modifier": "shot on Huawei P60 Pro, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "Xiaomi 14 Ultra",
+      "modifier": "shot on Xiaomi 14 Ultra, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "OnePlus 12",
+      "modifier": "shot on OnePlus 12, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "Sony Xperia 1 V",
+      "modifier": "shot on Sony Xperia 1 V, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "Nothing Phone 2",
+      "modifier": "shot on Nothing Phone 2, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "Oppo Find X7 Ultra",
+      "modifier": "shot on Oppo Find X7 Ultra, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    },
+    {
+      "name": "Vivo X100 Pro",
+      "modifier": "shot on Vivo X100 Pro, HDR clarity, AI-enhanced tone mapping, realistic colors, shallow depth",
+      "traits": [
+        "modern",
+        "bright",
+        "casual"
+      ],
+      "best_for": [
+        "lifestyle",
+        "social media",
+        "travel"
+      ]
+    }
+  ]
+}
