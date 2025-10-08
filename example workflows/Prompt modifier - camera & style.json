@@ -1,8 +1,8 @@
 {
   "id": "663f48e5-346b-440d-89ff-136c3be87a67",
   "revision": 0,
-  "last_node_id": 15,
-  "last_link_id": 11,
+  "last_node_id": 16,
+  "last_link_id": 15,
   "nodes": [
     {
       "id": 7,
@@ -16,7 +16,7 @@
         166
       ],
       "flags": {},
-      "order": 3,
+      "order": 2,
       "mode": 0,
       "inputs": [
         {
@@ -36,7 +36,7 @@
           "widget": {
             "name": "replace"
           },
-          "link": 6
+          "link": 15
         }
       ],
       "outputs": [
@@ -82,44 +82,6 @@
       "bgcolor": "#535"
     },
     {
-      "id": 14,
-      "type": "Text Multiline",
-      "pos": [
-        -848.2665405273438,
-        -203.45201110839844
-      ],
-      "size": [
-        290,
-        150
-      ],
-      "flags": {},
-      "order": 0,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "label": "STRING",
-          "name": "STRING",
-          "type": "STRING",
-          "slot_index": 0,
-          "links": [
-            5
-          ]
-        }
-      ],
-      "title": "Prompt",
-      "properties": {
-        "cnr_id": "was-ns",
-        "ver": "3.0.0",
-        "Node name for S&R": "Text Multiline"
-      },
-      "widgets_values": [
-        "an image of a happy couple getting married (@camera:1.1)."
-      ],
-      "color": "#323",
-      "bgcolor": "#535"
-    },
-    {
       "id": 8,
       "type": "ShowText|pysssss",
       "pos": [
@@ -133,7 +95,7 @@
       "flags": {
         "collapsed": false
       },
-      "order": 4,
+      "order": 3,
       "mode": 0,
       "inputs": [
         {
@@ -163,7 +125,7 @@
         "Node name for S&R": "ShowText|pysssss"
       },
       "widgets_values": [
-        "an image of a happy couple getting married (shot on Polaroid SX-70 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain, authentic, editorial work:1.1)."
+        "an image of a happy couple getting married (shot on Polaroid SX-70 using Canon EF 50mm f/1.2L with Kodak Portra 400 film, realistic texture, authentic tone mapping, film grain, cinematic, social media:1.1)."
       ],
       "color": "#232",
       "bgcolor": "#353"
@@ -180,7 +142,7 @@
         88
       ],
       "flags": {},
-      "order": 5,
+      "order": 4,
       "mode": 0,
       "inputs": [
         {
@@ -218,60 +180,39 @@
       ]
     },
     {
-      "id": 13,
-      "type": "Text Load Line From File",
+      "id": 14,
+      "type": "Text Multiline",
       "pos": [
-        -912.1582641601562,
-        134.8194580078125
+        -654.0001220703125,
+        -239.2064971923828
       ],
       "size": [
-        300,
-        308
+        290,
+        150
       ],
       "flags": {},
-      "order": 2,
+      "order": 0,
       "mode": 0,
-      "inputs": [
-        {
-          "label": "multiline_text",
-          "name": "multiline_text",
-          "shape": 7,
-          "type": "STRING",
-          "pos": [
-            10,
-            176
-          ],
-          "link": 11
-        }
-      ],
+      "inputs": [],
       "outputs": [
         {
-          "label": "line_text",
-          "name": "line_text",
+          "label": "STRING",
+          "name": "STRING",
           "type": "STRING",
           "slot_index": 0,
           "links": [
-            6
+            5
           ]
-        },
-        {
-          "label": "dictionary",
-          "name": "dictionary",
-          "type": "DICT",
-          "links": null
         }
       ],
+      "title": "Prompt",
       "properties": {
         "cnr_id": "was-ns",
         "ver": "3.0.0",
-        "Node name for S&R": "Text Load Line From File"
+        "Node name for S&R": "Text Multiline"
       },
       "widgets_values": [
-        "C:\\Users\\odonn\\Desktop\\ComfyUI_windows_portable\\ComfyUI\\wildcards\\roleplays.yaml",
-        "",
-        "TextBatch",
-        "index",
-        0
+        "an image of a happy couple getting married (@camera:1.1)."
       ],
       "color": "#323",
       "bgcolor": "#535"
@@ -280,8 +221,8 @@
       "id": 1,
       "type": "Camera Modifier Selector",
       "pos": [
-        -1245.0806884765625,
-        196.79977416992188
+        -635.1841430664062,
+        -10.14029598236084
       ],
       "size": [
         270,
@@ -316,7 +257,7 @@
           "name": "full_prompt",
           "type": "STRING",
           "links": [
-            11
+            15
           ]
         }
       ],
@@ -342,14 +283,6 @@
       "STRING"
     ],
     [
-      6,
-      13,
-      0,
-      7,
-      1,
-      "STRING"
-    ],
-    [
       7,
       7,
       0,
@@ -366,11 +299,11 @@
       "STRING"
     ],
     [
-      11,
+      15,
       1,
       4,
-      13,
-      0,
+      7,
+      1,
       "STRING"
     ]
   ],
@@ -378,10 +311,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.5209868481924497,
+      "scale": 0.8390545288824236,
       "offset": [
-        2254.2595311791524,
-        644.9243208709922
+        1643.0138144568875,
+        568.5549406740125
       ]
     },
     "frontendVersion": "1.23.4",

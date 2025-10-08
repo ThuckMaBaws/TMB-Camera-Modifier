@@ -2,67 +2,8 @@
   "id": "663f48e5-346b-440d-89ff-136c3be87a67",
   "revision": 0,
   "last_node_id": 23,
-  "last_link_id": 21,
+  "last_link_id": 22,
   "nodes": [
-    {
-      "id": 13,
-      "type": "Text Load Line From File",
-      "pos": [
-        -912.1582641601562,
-        134.8194580078125
-      ],
-      "size": [
-        300,
-        308
-      ],
-      "flags": {},
-      "order": 5,
-      "mode": 0,
-      "inputs": [
-        {
-          "label": "multiline_text",
-          "name": "multiline_text",
-          "shape": 7,
-          "type": "STRING",
-          "pos": [
-            10,
-            176
-          ],
-          "link": 11
-        }
-      ],
-      "outputs": [
-        {
-          "label": "line_text",
-          "name": "line_text",
-          "type": "STRING",
-          "slot_index": 0,
-          "links": [
-            6
-          ]
-        },
-        {
-          "label": "dictionary",
-          "name": "dictionary",
-          "type": "DICT",
-          "links": null
-        }
-      ],
-      "properties": {
-        "cnr_id": "was-ns",
-        "ver": "3.0.0",
-        "Node name for S&R": "Text Load Line From File"
-      },
-      "widgets_values": [
-        "C:\\Users\\odonn\\Desktop\\ComfyUI_windows_portable\\ComfyUI\\wildcards\\roleplays.yaml",
-        "",
-        "TextBatch",
-        "index",
-        0
-      ],
-      "color": "#323",
-      "bgcolor": "#535"
-    },
     {
       "id": 14,
       "type": "Text Multiline",
@@ -113,7 +54,7 @@
         166
       ],
       "flags": {},
-      "order": 6,
+      "order": 5,
       "mode": 0,
       "inputs": [
         {
@@ -133,7 +74,7 @@
           "widget": {
             "name": "replace"
           },
-          "link": 6
+          "link": 22
         }
       ],
       "outputs": [
@@ -192,7 +133,7 @@
       "flags": {
         "collapsed": false
       },
-      "order": 7,
+      "order": 6,
       "mode": 0,
       "inputs": [
         {
@@ -222,7 +163,7 @@
         "Node name for S&R": "ShowText|pysssss"
       },
       "widgets_values": [
-        "an image of a happy couple getting married (shot on Ricoh GR III using Nikon 105mm f/2.5 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain, cinematic, social media:1.1)."
+        "an image of a happy couple getting married (shot on Leica M10 Monochrom using Leica Summicron-M 35mm f/2 with Kodak Ektachrome 100 film, realistic texture, authentic tone mapping, film grain, cinematic, social media:1.1)."
       ],
       "color": "#232",
       "bgcolor": "#353"
@@ -322,7 +263,7 @@
         137.81797790527344
       ],
       "flags": {},
-      "order": 8,
+      "order": 7,
       "mode": 0,
       "inputs": [
         {
@@ -414,7 +355,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 10,
+      "order": 9,
       "mode": 0,
       "inputs": [
         {
@@ -465,7 +406,7 @@
         473.3246154785156
       ],
       "flags": {},
-      "order": 11,
+      "order": 10,
       "mode": 0,
       "inputs": [
         {
@@ -495,7 +436,7 @@
         262
       ],
       "flags": {},
-      "order": 9,
+      "order": 8,
       "mode": 0,
       "inputs": [
         {
@@ -534,7 +475,7 @@
         "Node name for S&R": "KSampler"
       },
       "widgets_values": [
-        572884341818807,
+        422038034514044,
         "randomize",
         20,
         6,
@@ -547,8 +488,8 @@
       "id": 1,
       "type": "Camera Modifier Selector",
       "pos": [
-        -899.0262451171875,
-        514.984619140625
+        -909.7528686523438,
+        178.8920440673828
       ],
       "size": [
         270,
@@ -583,7 +524,7 @@
           "name": "full_prompt",
           "type": "STRING",
           "links": [
-            11
+            22
           ]
         }
       ],
@@ -609,14 +550,6 @@
       "STRING"
     ],
     [
-      6,
-      13,
-      0,
-      7,
-      1,
-      "STRING"
-    ],
-    [
       7,
       7,
       0,
@@ -630,14 +563,6 @@
       0,
       12,
       1,
-      "STRING"
-    ],
-    [
-      11,
-      1,
-      4,
-      13,
-      0,
       "STRING"
     ],
     [
@@ -711,6 +636,14 @@
       23,
       0,
       "IMAGE"
+    ],
+    [
+      22,
+      1,
+      4,
+      7,
+      1,
+      "STRING"
     ]
   ],
   "groups": [],
@@ -719,8 +652,8 @@
     "ds": {
       "scale": 0.8390545288824237,
       "offset": [
-        1246.1553881547738,
-        11.712264993331825
+        1451.1480246036763,
+        432.4238967750914
       ]
     },
     "frontendVersion": "1.23.4",
